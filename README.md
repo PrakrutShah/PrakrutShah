@@ -1,6 +1,10 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFE3F1,50:F5A6D0,100:DB6FA8&height=220&section=header&text=Prakrut%20Shah&fontSize=55&fontColor=272033&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20CS%20Engineering%20Student&descAlignY=60&descSize=18" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+  <img alt="Prakrut Shah — CS Engineering Student | Building Apps, Exploring AI & Turning Ideas into Code" src="./header-light.svg" width="100%">
+</picture>
 
   <h2>Hey, I'm Prakrut 👋</h2>
 
