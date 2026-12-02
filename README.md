@@ -43,7 +43,7 @@ I'm a Computer Science Engineering student interested in building useful digital
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/PrakrutShah.png" width="200" alt="Prakrut Shah">
+<img src="./Neon%20Developer%20Portfolio%20Portrait.png" width="280" alt="Prakrut Shah — Build, Innovate, Lead">
 
 </td>
 </tr>
